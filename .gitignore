@@ -1,0 +1,23 @@
+# Dependencias de npm (se reinstalan con: npm install)
+node_modules/
+
+# Salidas temporales de Playwright
+test-results/
+playwright-report/
+
+# Reportes HTML de Playwright: sus trazas guardan las respuestas completas del sitio,
+# incluida la de /wp-json/wp/v2/users (nombre del administrador). Como evidencia se
+# conservan e2e-resultados.json, los JSON de axe y las capturas.
+evidencias/**/e2e-html/
+
+# Credenciales locales, si alguna vez se usan (nunca se suben)
+.env
+.env.*
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+
+# Bloqueos de LibreOffice / Word mientras un documento está abierto
+.~lock.*#
+~$*

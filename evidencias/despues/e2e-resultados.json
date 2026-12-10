@@ -1,0 +1,736 @@
+{
+  "config": {
+    "argv": [
+      "C:\\laragon\\bin\\nodejs\\node-v24.22.3-win-x64\\node.exe",
+      "C:\\xampp\\htdocs\\calidad-wordpress\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\xampp\\htdocs\\calidad-wordpress\\playwright.config.js",
+    "rootDir": "C:/xampp/htdocs/calidad-wordpress/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/xampp/htdocs/calidad-wordpress/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/xampp/htdocs/calidad-wordpress/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\xampp\\htdocs\\calidad-wordpress\\tests",
+        "snapshotDir": "C:\\xampp\\htdocs\\calidad-wordpress\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://3.137.215.217/76089070_multisitio2/",
+          "screenshot": "on",
+          "trace": "retain-on-failure",
+          "locale": "es-PE"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "evidencias/despues/e2e-html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidencias/despues/e2e-resultados.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "accesibilidad.spec.js",
+      "file": "accesibilidad.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AXE-01 inicio",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6756,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "inicio: 0 reglas, 0 elementos\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:01:28.787Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\accesibilidad-AXE-01-inicio\\test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "285dcd9c02fde27b5b4b-c8c8b8f0e2a155da667a",
+          "file": "accesibilidad.spec.js",
+          "line": 20,
+          "column": 3
+        },
+        {
+          "title": "AXE-02 admision",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4653,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "admision: 0 reglas, 0 elementos\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:01:35.644Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\accesibilidad-AXE-02-admision\\test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "285dcd9c02fde27b5b4b-9ffee251e2ed7d1bd6b4",
+          "file": "accesibilidad.spec.js",
+          "line": 20,
+          "column": 3
+        },
+        {
+          "title": "AXE-03 programas-de-estudio",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4247,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "programas-de-estudio: 0 reglas, 0 elementos\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:01:40.304Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\accesibilidad-AXE-03-programas-de-estudio\\test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "285dcd9c02fde27b5b4b-56952a8bbf9c7f0fb0a1",
+          "file": "accesibilidad.spec.js",
+          "line": 20,
+          "column": 3
+        },
+        {
+          "title": "AXE-04 contactanos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5440,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "contactanos: 0 reglas, 0 elementos\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:01:44.559Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\accesibilidad-AXE-04-contactanos\\test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "285dcd9c02fde27b5b4b-868bafcf6fda61252758",
+          "file": "accesibilidad.spec.js",
+          "line": 20,
+          "column": 3
+        },
+        {
+          "title": "AXE-05 noticias",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3670,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "noticias: 0 reglas, 0 elementos\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:01:50.007Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\accesibilidad-AXE-05-noticias\\test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "285dcd9c02fde27b5b4b-2ce1a76e643c2a5ed0aa",
+          "file": "accesibilidad.spec.js",
+          "line": 20,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "e2e.spec.js",
+      "file": "e2e.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "E2E-01 La página de inicio carga con el nombre de la institución",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3582,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:01:53.693Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\e2e-E2E-01-La-página-de-in-93492-el-nombre-de-la-institución\\test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-c97c8573617e2ccfe8d4",
+          "file": "e2e.spec.js",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "E2E-02 Todas las páginas del menú principal responden 200",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15942,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Enlaces del menú revisados: 9\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:01:57.282Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\e2e-E2E-02-Todas-las-págin-3c756-enú-principal-responden-200\\test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-65721096d99e8ba4efc2",
+          "file": "e2e.spec.js",
+          "line": 11,
+          "column": 1
+        },
+        {
+          "title": "E2E-03 Una dirección inexistente muestra una página 404 útil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4508,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:02:13.235Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\e2e-E2E-03-Una-dirección-i-03255-muestra-una-página-404-útil\\test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-a1fe3eba75a78386bd16",
+          "file": "e2e.spec.js",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "E2E-04 La búsqueda encuentra la página de Admisión",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3136,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:02:17.755Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\e2e-E2E-04-La-búsqueda-encuentra-la-página-de-Admisión\\test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-ba8836d38b215e6639c7",
+          "file": "e2e.spec.js",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "E2E-05 En móvil (400 px) el menú se abre con su botón",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3485,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:02:20.900Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\e2e-E2E-05-En-móvil-400-px-el-menú-se-abre-con-su-botón\\test-finished-1.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-90e595c47dd1f5010df8",
+          "file": "e2e.spec.js",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "E2E-06 Cada campo del formulario de contacto tiene una etiqueta accesible",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4682,
+                  "error": {
+                    "message": "Error: Campos que solo tienen placeholder\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Nombre\",\u001b[39m\n\u001b[31m+   \"Asunto\",\u001b[39m\n\u001b[31m+   \"example@mail.com\",\u001b[39m\n\u001b[31m+   \"Mensaje\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                    "stack": "Error: Campos que solo tienen placeholder\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Nombre\",\u001b[39m\n\u001b[31m+   \"Asunto\",\u001b[39m\n\u001b[31m+   \"example@mail.com\",\u001b[39m\n\u001b[31m+   \"Mensaje\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at C:\\xampp\\htdocs\\calidad-wordpress\\tests\\e2e.spec.js:59:61",
+                    "location": {
+                      "file": "C:\\xampp\\htdocs\\calidad-wordpress\\tests\\e2e.spec.js",
+                      "column": 61,
+                      "line": 59
+                    },
+                    "snippet": " \u001b[90m 57 |\u001b[39m   })\u001b[33m.\u001b[39mmap(el \u001b[33m=>\u001b[39m el\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'placeholder'\u001b[39m) \u001b[33m||\u001b[39m el\u001b[33m.\u001b[39mname))\u001b[33m;\u001b[39m\n \u001b[90m 58 |\u001b[39m   console\u001b[33m.\u001b[39mlog(\u001b[32m`Campos: ${n} · sin etiqueta: ${sinEtiqueta.length}`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 59 |\u001b[39m   expect(sinEtiqueta\u001b[33m,\u001b[39m \u001b[32m'Campos que solo tienen placeholder'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 60 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 61 |\u001b[39m\n \u001b[90m 62 |\u001b[39m test(\u001b[32m'E2E-07 No queda contenido de ejemplo de WordPress publicado'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ request }) \u001b[33m=>\u001b[39m {"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\xampp\\htdocs\\calidad-wordpress\\tests\\e2e.spec.js",
+                        "column": 61,
+                        "line": 59
+                      },
+                      "message": "Error: Campos que solo tienen placeholder\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Nombre\",\u001b[39m\n\u001b[31m+   \"Asunto\",\u001b[39m\n\u001b[31m+   \"example@mail.com\",\u001b[39m\n\u001b[31m+   \"Mensaje\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  57 |   }).map(el => el.getAttribute('placeholder') || el.name));\n  58 |   console.log(`Campos: ${n} · sin etiqueta: ${sinEtiqueta.length}`);\n> 59 |   expect(sinEtiqueta, 'Campos que solo tienen placeholder').toEqual([]);\n     |                                                             ^\n  60 | });\n  61 |\n  62 | test('E2E-07 No queda contenido de ejemplo de WordPress publicado', async ({ request }) => {\n    at C:\\xampp\\htdocs\\calidad-wordpress\\tests\\e2e.spec.js:59:61"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Campos: 4 · sin etiqueta: 4\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:02:24.393Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\e2e-E2E-06-Cada-campo-del--32206-iene-una-etiqueta-accesible\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\e2e-E2E-06-Cada-campo-del--32206-iene-una-etiqueta-accesible\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\e2e-E2E-06-Cada-campo-del--32206-iene-una-etiqueta-accesible\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\xampp\\htdocs\\calidad-wordpress\\tests\\e2e.spec.js",
+                    "column": 61,
+                    "line": 59
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-9dd390167f929d97b4d3",
+          "file": "e2e.spec.js",
+          "line": 47,
+          "column": 1
+        },
+        {
+          "title": "E2E-07 No queda contenido de ejemplo de WordPress publicado",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2022,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:02:29.515Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-f4c996a5b74a13e5e9a6",
+          "file": "e2e.spec.js",
+          "line": 62,
+          "column": 1
+        },
+        {
+          "title": "E2E-08 La API REST no publica la lista de usuarios",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1317,
+                  "error": {
+                    "message": "Error: Usuarios visibles sin iniciar sesión\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m",
+                    "stack": "Error: Usuarios visibles sin iniciar sesión\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n    at C:\\xampp\\htdocs\\calidad-wordpress\\tests\\e2e.spec.js:72:60",
+                    "location": {
+                      "file": "C:\\xampp\\htdocs\\calidad-wordpress\\tests\\e2e.spec.js",
+                      "column": 60,
+                      "line": 72
+                    },
+                    "snippet": " \u001b[90m 70 |\u001b[39m   \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mstatus() \u001b[33m===\u001b[39m \u001b[35m200\u001b[39m) { \u001b[36mtry\u001b[39m { usuarios \u001b[33m=\u001b[39m (\u001b[36mawait\u001b[39m r\u001b[33m.\u001b[39mjson())\u001b[33m.\u001b[39mlength \u001b[33m||\u001b[39m \u001b[35m0\u001b[39m\u001b[33m;\u001b[39m } \u001b[36mcatch\u001b[39m { usuarios \u001b[33m=\u001b[39m \u001b[35m0\u001b[39m\u001b[33m;\u001b[39m } }\n \u001b[90m 71 |\u001b[39m   console\u001b[33m.\u001b[39mlog(\u001b[32m`wp-json/wp/v2/users → ${r.status()} · usuarios visibles: ${usuarios}`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 72 |\u001b[39m   expect(usuarios\u001b[33m,\u001b[39m \u001b[32m'Usuarios visibles sin iniciar sesión'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 73 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 74 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\xampp\\htdocs\\calidad-wordpress\\tests\\e2e.spec.js",
+                        "column": 60,
+                        "line": 72
+                      },
+                      "message": "Error: Usuarios visibles sin iniciar sesión\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n  70 |   if (r.status() === 200) { try { usuarios = (await r.json()).length || 0; } catch { usuarios = 0; } }\n  71 |   console.log(`wp-json/wp/v2/users → ${r.status()} · usuarios visibles: ${usuarios}`);\n> 72 |   expect(usuarios, 'Usuarios visibles sin iniciar sesión').toBe(0);\n     |                                                            ^\n  73 | });\n  74 |\n    at C:\\xampp\\htdocs\\calidad-wordpress\\tests\\e2e.spec.js:72:60"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "wp-json/wp/v2/users → 200 · usuarios visibles: 1\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:02:31.564Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\e2e-E2E-08-La-API-REST-no-publica-la-lista-de-usuarios\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\xampp\\htdocs\\calidad-wordpress\\test-results\\e2e-E2E-08-La-API-REST-no-publica-la-lista-de-usuarios\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\xampp\\htdocs\\calidad-wordpress\\tests\\e2e.spec.js",
+                    "column": 60,
+                    "line": 72
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "616cc0f313d283bb66d2-e06f2b07bb2e96ecb80c",
+          "file": "e2e.spec.js",
+          "line": 67,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-10T13:01:28.349Z",
+    "duration": 64582.315,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

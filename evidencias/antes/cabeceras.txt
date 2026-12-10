@@ -1,0 +1,9 @@
+﻿HTTP/1.1 200 OK
+Date: Wed, 09 Dec 2026 15:03:41 GMT
+Server: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.1.10
+X-Powered-By: PHP/8.1.10
+Link: <http://3.137.215.217/76089070_multisitio2/wp-json/>; rel="https://api.w.org/"
+Link: <http://3.137.215.217/76089070_multisitio2/wp-json/wp/v2/pages/13>; rel="alternate"; title="JSON"; type="application/json"
+Link: <http://3.137.215.217/76089070_multisitio2/>; rel=shortlink
+Content-Type: text/html; charset=UTF-8
+

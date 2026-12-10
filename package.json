@@ -1,0 +1,17 @@
+{
+  "name": "calidad-wordpress",
+  "version": "1.0.0",
+  "description": "Evaluación de calidad web del sitio WordPress del IESTP Jorge Basadre (Gestión de Calidad Web, APSW 2026-II)",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "capturas": "node scripts/capturas.js",
+    "reporte": "playwright show-report"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2"
+  }
+}
